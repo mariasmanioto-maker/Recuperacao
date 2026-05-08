@@ -1,0 +1,19 @@
+body{
+    background: #ffdef2;
+    text-align: center;
+    font-family: Arial;
+    }
+    
+    h1{
+    color: rgb(250, 10, 150);
+    }
+    button{
+        width: 80px;
+        height: 80px;
+        background: radial-gradient(circle, rgb(255, 220, 237), rgb(255, 0, 157));
+        border-radius: 50%;
+        border: nome;
+        cursor: pointer;
+        margin-top: auto;
+        transition: 0.3s;
+    }
